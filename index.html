@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Station System</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Weather Station System</h1>
+        <p class="subtitle">
+            Weather Monitoring Dashboard
+        </p>
+
+        <form action="/weather" method="POST">
+
+            <label>Station Location</label>
+            <input type="text" name="location"
+                   placeholder="Enter city name" required>
+
+            <label>Temperature (°C)</label>
+            <input type="number" name="temperature"
+                   step="any" placeholder="Enter temperature"
+                   required>
+
+            <label>Humidity (%)</label>
+            <input type="number" name="humidity"
+                   step="any" placeholder="Enter humidity"
+                   required>
+
+            <label>Atmospheric Pressure (hPa)</label>
+            <input type="number" name="pressure"
+                   step="any" placeholder="Enter pressure"
+                   required>
+
+            <label>Wind Speed (km/h)</label>
+            <input type="number" name="windSpeed"
+                   step="any" placeholder="Enter wind speed"
+                   required>
+
+            <button type="submit">
+                Submit Weather Data
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
